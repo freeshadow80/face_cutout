@@ -1,0 +1,118 @@
+﻿얼굴 누끼 (face_cutout) — 무료 배포판 사용권 계약
+Copyright (c) 2026 freeshadow80 All rights reserved.
+
+이 계약은 "얼굴 누끼"(face_cutout.exe와 함께 배포되는 이 프로그램 고유의 파일, 이하
+"프로그램")를 사용하는 개인·회사·기관(이하 "사용자")과 저작권자 사이의 조건입니다.
+프로그램을 설치·실행·복사하면 이 계약에 동의한 것으로 봅니다.
+프로그램은 실행 파일(바이너리)로만 배포합니다.
+
+[쉬운 요약]
+- 개인·기업·학교·공공기관 누구나 무료로 쓸 수 있습니다(업무용 포함, 설치 대수 제한 없음).
+- 만든 결과 이미지는 마음대로 쓸 수 있습니다(상업적 용도 포함).
+- 회사·기관 안에서 임직원에게 나누어 주는 사내 배포는 허용합니다.
+- 프로그램 수정·역설계, 판매·대여, 상업용 제품 포함, 회사 밖 재배포는 할 수 없습니다.
+- 공식 배포처의 다운로드 링크를 알려 주는 것은 자유입니다.
+
+제1조 (사용 허락)
+저작권자는 사용자에게 프로그램을 무료로 설치하고 사용할 수 있는 비독점적·양도 불가능한
+권리를 허락합니다. 개인 용도와 회사·기관의 업무 용도 모두 포함하며, 설치 대수와 사용
+기간에 제한이 없습니다.
+
+제2조 (결과물)
+프로그램으로 만든 결과 이미지에 대한 권리는 사용자에게 있으며, 이 계약은 결과물의 사용을
+제한하지 않습니다(상업적 이용 포함). 다만 사진 속 인물의 초상권 등 원본 사진에 대한
+권리 처리는 사용자의 책임입니다.
+
+제3조 (사내 배포 허락)
+회사·기관(지배 관계에 있는 계열사 포함)은 아래 조건을 지키면 프로그램을 사내 공유 폴더·
+사내망·배포 도구 등으로 임직원(회사 업무를 위해 일하는 개인 계약자 포함)에게 나누어 주고
+설치하게 할 수 있습니다.
+  1. 배포본을 바꾸지 않은 그대로(파일 추가·삭제·변경 없이) 배포할 것
+  2. 무료로 나누어 줄 것
+  3. 이 LICENSE.txt와 notices 폴더를 함께 전달할 것
+회사 밖(고객·협력사·일반 공개 등)으로의 배포는 이 허락에 포함되지 않습니다.
+
+제4조 (금지 사항)
+사용자는 다음 행위를 할 수 없습니다.
+  1. 프로그램을 판매·대여·임대하거나 유료로 제공하는 행위
+  2. 프로그램을 상업용 제품·서비스(온라인 서비스 포함)에 포함하거나 그 일부로 제공하는 행위
+  3. 제3조의 사내 배포를 제외하고 프로그램을 재배포하는 행위
+     (다른 웹사이트·자료실·파일 공유 서비스에 올리는 것 포함)
+  4. 프로그램을 수정·변형하거나, 역설계·디컴파일·디스어셈블하는 행위
+     (관련 법률이 명시적으로 허용하는 범위는 예외)
+  5. 저작권 표시·이 계약·제3자 고지를 삭제하거나 변경하는 행위
+위 행위가 필요하면 저작권자에게 서면(이메일 포함)으로 별도 허락을 받아야 합니다.
+
+제5조 (배포 형태)
+프로그램은 실행 파일(바이너리) 형태로만 제공하며, 이 계약은 실행 파일을 사용할 권리 외의
+어떠한 권리도 허락하지 않습니다. 프로그램에 대한 저작권과 그 밖의 모든 권리는 저작권자에게 있습니다.
+
+제6조 (제3자 구성요소)
+함께 배포되는 AI 모델(models\), ONNX Runtime·DirectML(runtime\), 실행 파일에 포함된
+Rust 라이브러리와 글꼴은 이 계약이 아니라 각자의 라이선스를 따르며, docs\notices 폴더에
+고지되어 있습니다. 이 계약은 그 구성요소의 라이선스가 사용자에게 주는 권리를 제한하지
+않습니다. Google MediaPipe 모델 카드에 따라 프로그램을 감시·신원 인식이나 사람의 생명과
+관련된 판단에 사용할 수 없습니다.
+
+제7조 (무보증)
+프로그램은 "있는 그대로" 무료로 제공되며, 저작권자는 상품성, 특정 목적에의 적합성,
+결과의 정확성, 오류가 없음 등 어떠한 명시적·묵시적 보증도 하지 않습니다.
+
+제8조 (책임의 제한)
+관련 법률이 허용하는 최대 범위에서, 저작권자는 프로그램의 사용 또는 사용 불능으로
+발생한 직접·간접·부수적·특별·결과적 손해(데이터 손실, 업무 중단 등 포함)에 대해 책임을
+지지 않습니다.
+
+제9조 (계약의 종료)
+사용자가 이 계약을 위반하면 사용 권리는 자동으로 종료되며, 사용자는 프로그램과 그
+복사본을 모두 삭제해야 합니다. 결과물에 대한 제2조의 권리는 종료 후에도 유지됩니다.
+
+제10조 (기타)
+이 계약의 한국어 내용과 아래 영어 번역이 다르면 한국어 내용을 우선합니다.
+
+================================================================================
+Face Cutout (face_cutout) — Free Edition License Agreement (English translation)
+Copyright (c) 2026 freeshadow80@gmail.com. All rights reserved.
+
+The program is distributed as an executable (binary) only. By installing, running or copying the program, you agree to these terms.
+
+1. Grant. You may install and use the program free of charge, for personal use and
+   for the business operations of your company or institution, on any number of
+   computers, without time limit. This is a non-exclusive, non-transferable license.
+2. Output. You own the images you create with the program and may use them for any
+   purpose, including commercial use. You are responsible for any rights in the
+   original photos (such as portrait rights).
+3. In-house distribution. A company or institution (including its affiliates) may
+   distribute the program to its employees and individual contractors through shared
+   folders, the intranet or deployment tools, provided that the package is unmodified,
+   it is free of charge, and this LICENSE.txt and the notices folder are included.
+   Distribution outside the company is not permitted.
+4. Restrictions. You may not: (a) sell, rent, lease or charge for the program;
+   (b) include the program in, or provide it as part of, a commercial product or
+   service (including online services); (c) redistribute the program except as
+   allowed in section 3 (including uploading it to other websites, download sites or
+   file-sharing services); (d) modify, reverse-engineer, decompile or disassemble the
+   program, except to the extent expressly permitted by applicable law; or (e) remove
+   or alter copyright notices, this agreement or third-party notices. Contact the
+   copyright holder for separate permission.
+5. Form of distribution. The program is provided as an executable (binary) only,
+   and no rights other than the right to use it are granted.
+   All rights in the program are reserved by the copyright holder.
+6. Third-party components. The AI models (models\), ONNX Runtime and DirectML
+   (runtime\), and the Rust libraries and fonts included in the executable are
+   governed by their own licenses, listed in docs\notices. This agreement does not
+   restrict the rights those licenses give you. Per the Google MediaPipe model card,
+   the program may not be used for surveillance, identity recognition, or decisions
+   affecting human life.
+7. No warranty. The program is provided "AS IS", free of charge, without warranty of
+   any kind, express or implied, including merchantability, fitness for a particular
+   purpose, accuracy of results, or absence of errors.
+8. Limitation of liability. To the maximum extent permitted by law, the copyright
+   holder is not liable for any direct, indirect, incidental, special or
+   consequential damages (including data loss or business interruption) arising from
+   the use of or inability to use the program.
+9. Termination. Your rights end automatically if you breach this agreement, and you
+   must then delete all copies of the program. Your rights in the output (section 2)
+   survive termination.
+10. Language. If this English translation differs from the Korean text, the Korean
+    text prevails.
